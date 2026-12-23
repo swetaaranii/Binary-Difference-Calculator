@@ -237,3 +237,4 @@ Verified on the programmed Shrike Lite board across all four switch combinations
 * [Vicharak Shrike & Shrike Lite Documentation](https://vicharak-in.github.io/shrike/)
 * [Vicharak Shrike GitHub Repository](https://github.com/vicharak-in/shrike)
 * Renesas Electronics — *Go Configure Software Hub v6.56.002 & ForgeFPGA SLG47910 User Guide*
+
