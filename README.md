@@ -192,11 +192,11 @@ Compiled in **Renesas Go Configure Software Hub `v6.56.002`** with **0 linter er
 ### 3. Hardware Testing
 Verified on the programmed Shrike Lite board across all four switch combinations (`SW1 = B`, `SW2 = A`), achieving a 100% match with simulation and the truth table:
 
-| `A = 0, B = 0` *(Neither ON)*<br>`D = 0, Bo = 0` · Both LEDs OFF | `A = 0, B = 1` *(SW1 ON, SW2 OFF)*<br>`D = 1, Bo = 1` · Green & Red ON |
+| `A = 0, B = 0` *(Neither ON)*<br>`D = 0, Bo = 0` · Both LEDs OFF | `A = 0, B = 1` *(SW2 OFF, SW1 ON)*<br>`D = 1, Bo = 0` · Green ON |
 | :---: | :---: |
 | <img src="images/hardware_setup/neither_switch_on.jpeg" alt="Neither Switch ON" width="280"> | <img src="images/hardware_setup/sw1_on_sw2_off.jpeg" alt="SW1 ON SW2 OFF" width="280"> |
 
-| `A = 1, B = 0` *(SW1 OFF, SW2 ON)*<br>`D = 1, Bo = 0` · Green ON | `A = 1, B = 1` *(Both ON)*<br>`D = 0, Bo = 0` · Both LEDs OFF |
+| `A = 1, B = 0` *(SW2 ON, SW1 OFF)*<br>`D = 1, Bo = 1` · Green & Red ON | `A = 1, B = 1` *(Both ON)*<br>`D = 0, Bo = 0` · Both LEDs OFF |
 | :---: | :---: |
 | <img src="images/hardware_setup/sw1_off_sw2_on.jpeg" alt="SW1 OFF SW2 ON" width="280"> | <img src="images/hardware_setup/both_switch_on.jpeg" alt="Both Switches ON" width="280"> |
 
